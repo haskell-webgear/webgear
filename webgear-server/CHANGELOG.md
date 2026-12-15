@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Support aeson-2.3
+
 ## [1.5.1] - 2026-08-09
 
 ### Changed
