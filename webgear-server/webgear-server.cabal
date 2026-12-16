@@ -92,7 +92,7 @@ library
   other-modules:      Paths_webgear_server
   autogen-modules:    Paths_webgear_server
   hs-source-dirs:     src
-  build-depends:      aeson >=2.1 && <2.3
+  build-depends:      aeson >=2.1 && <2.4
                     , arrows ==0.4.*
                     , binary >= 0.8.0.0 && <0.9
                     , cookie >=0.4.5 && <0.6
